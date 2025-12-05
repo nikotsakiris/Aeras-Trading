@@ -1,0 +1,38 @@
+the sugarmoma
+
+I will create a trading bot that will detect the resistance and support points and then buy and short with leverage simultaneously. 
+The leverage multipliers are going to be such that the position is not going to be LIQUIDATED by the initial fluctuations in the price and the fact that the point of purchase was a support/resistance point gives a high propability that the price is going to follow a monotonous trend for a considerable interval. 
+Also, the multipliers are going to be calculated based on an analysis of the history of the asset and the fluctuations when it hits a resistance/support point (to find the maximum multiplier) and an analysis of the general trend of the asset to give unequal weight to the two different purchases (more weight on the more likely).
+
+
+
+getting the support and resistance levels
+
+From the history you get the moving average and then find the inflection points of it that will indicate where the price bounched. Then you check the extreme values there and of they align with othere points you have found your support/ resistance level.
+
+
+the parameters
+
+If we can get trades to have a total commission of 0.04% or less we should use a 0.4 buffer with 8 colinear points. If our commission has to be 0.09% the we should use the safer 0.3 buffer with 11 colinear points. That results in doing a smaller overall amount of trades with a greater win precentage so the total money lost from commissions is smaller. If commissions get any higher than that its is very unlikely that we will be profitable.
+Another very profitable setting is 0.5 buffer with 3 colinear points at depth 120.
+
+
+
+1 K celebration:
+
+We go to a strip club that weekend. No strings attached...
+
+10 K celebration:
+
+We go IMMEDIATELY to Chiapas, Mexico. As soon as we hit 10 k we book tickets for the weekend. ACTUALLY no strings attached...
+
+100 K celebration:
+
+We take a trip around the world. Stopping on at least one country from each continent.
+
+1 M celebration:
+
+We buy a HUMONGOUS plot of land in Chiapas, Mexico, ONLY IF IT IS WORTH IT, OR we buy a helicopter, learn how to fly it and then sell it.
+
+
+
